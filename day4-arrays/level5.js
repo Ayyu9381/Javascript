@@ -52,7 +52,7 @@ let studentMarks = [100,98,85,45,34,78];
 function pass(arr){
     let count = 0;
     for (let cur of arr){
-        if (cur < 35){
+        if (cur >= 35){
             count++;
         }
     }
@@ -79,9 +79,9 @@ let products = [
     { name : "Sumsung Phone", price : 4000},
     { name : "Nokia Phone", price : 30000}
 ]
-let high = products[0].price;
+let high = products[0];
 for (let cur of products){
-    if (cur.price > high){
+    if (cur.price > high.price){
         high = cur.price;
     }
 }
@@ -107,10 +107,12 @@ console.log(r81);
 
 // 48. Create two arrays of numbers and combine them into a single array without using concat().
 console.log("48. Create two arrays of numbers and combine them into a single array without using concat().");
-let a1 = [10,20,30,40,50,60];
-let a2 = ["Ayyappa", "Gayathri", "Aryan"];
-let a3 = a1.concat(a2);
-console.log(a3); 
+let a1 = [10, 20, 30, 40, 50, 60];
+let a2 = [70, 80, 90];
+
+let a3 = [...a1, ...a2];
+
+console.log(a3);
 
 // 49. Create a function that accepts a shopping cart array and a discount percentage, 
 // then returns the final bill after applying the discount.
