@@ -82,7 +82,7 @@ let products = [
 let high = products[0];
 for (let cur of products){
     if (cur.price > high.price){
-        high = cur.price;
+        high = cur;
     }
 }
 console.log(high);
