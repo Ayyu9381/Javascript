@@ -60,3 +60,10 @@ console.log(r9);
 console.log(a9); 
 
 // 40. Use sort() to arrange numbers in ascending order. (Hint: use a numeric comparison callback.)
+let arr = [50, 10, 100, 25, 5, 80];
+
+let result = arr.sort((a, b) => {
+    return a - b;
+});
+
+console.log(result);
